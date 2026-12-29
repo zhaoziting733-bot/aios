@@ -1,0 +1,19 @@
+{
+  "name": "antispace-google-drive",
+  "private": true,
+  "scripts": {
+    "check": "tsc -p tsconfig.test.json --noEmit",
+    "test": "node --import tsx --test test/*.test.ts",
+    "dev": "anti dev"
+  },
+  "dependencies": {
+    "@antispace/sdk": "0.0.19-beta.6",
+    "hono": "4.10.0"
+  },
+  "devDependencies": {
+    "@antispace/cli": "1.0.7-beta.3",
+    "@types/node": "^22",
+    "tsx": "^4.20.0",
+    "typescript": "^5.7.2"
+  }
+}
