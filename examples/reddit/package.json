@@ -1,0 +1,16 @@
+{
+  "name": "antispace-reddit",
+  "private": true,
+  "scripts": {
+    "dev": "anti dev",
+    "test": "tsc && node --test thread.test.cjs"
+  },
+  "dependencies": {
+    "@antispace/sdk": "0.0.19-beta.6",
+    "hono": "4.6.15"
+  },
+  "devDependencies": {
+    "@antispace/cli": "1.0.7-beta.3",
+    "typescript": "5.7.2"
+  }
+}
